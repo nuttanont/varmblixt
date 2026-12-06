@@ -1,0 +1,5 @@
+node_modules/
+*.log
+.DS_Store
+# Local pairing secrets for the virtual Home switch (generated on first run)
+switch.config.json

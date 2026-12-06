@@ -1,0 +1,15 @@
+{
+  "name": "varmblixt",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smooth rainbow color cycling for an IKEA VARMBLIXT lamp over Matter, with an Apple Home switch",
+  "scripts": {
+    "switch": "node rainbow-switch.mjs",
+    "rainbow": "python3 xyloop.py"
+  },
+  "dependencies": {
+    "@matter/main": "^0.18.1",
+    "@matter/nodejs": "^0.18.1",
+    "@matter/nodejs-shell": "^0.18.1"
+  }
+}
